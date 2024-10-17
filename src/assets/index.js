@@ -27,7 +27,7 @@ window.addEventListener('load', ()=> {
 
 
 // EMAIL FORM INPUTS VALIDATION FUNCTION
-const emailValidation = (emailId, errorMessageId) => {
+const emailValidation = (emailId, errorMessageId, event) => {
   const emailInput = document.getElementById(emailId);
   const errorMessage = document.getElementById(errorMessageId);
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

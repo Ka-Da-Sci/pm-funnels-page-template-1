@@ -5,16 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Landing Page</title>
     <link
-      rel="icon"
-      href="./assets/images/logo-without-name.svg"
-      type="image/x-icon"
-    />
-    <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
     <link
       href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kodchasan:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap"
       rel="stylesheet"
@@ -32,7 +28,7 @@
   <body>
     <section
       id="header"
-      class="z-20 bg-[#ffffff] [animation-fill-mode:forwards] fixed inset-x-0"
+      class="z-20 bg-[#ffffff] fixed inset-x-0"
     >
       <div
         class="header container mx-auto flex flex-row gap-10 items-center justify-between h-[76px] px-[5%] py-0"
@@ -80,7 +76,7 @@
             pellentesque elit.
           </h1>
           <p
-            class="capitalize p-2 w-full max-w-[800px] [@media_(max-width:400px)]:max-w-[90%] font-[Sora] font-light text-center text-sm rounded-lg antialiased"
+            class="p-2 w-full max-w-[800px] [@media_(max-width:400px)]:max-w-[90%] font-[Sora] font-light text-center text-sm rounded-lg antialiased"
           >
             Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
             vulputate nisl eu. Vestibulum odio maecenas bibendum aliquam ut
@@ -89,7 +85,7 @@
         </div>
 
         <div
-          class="w-full flex flex-col sm:flex-row gap-6 items-center justify-center"
+          class="w-full flex flex-col md:flex-row gap-6 items-center justify-center"
         >
           <div class="w-full max-w-[650px] flex flex-col gap-6 items-center">
             <iframe
@@ -111,7 +107,7 @@
             </p>
           </div>
 
-          <ul class="flex flex-col gap-4 w-full">
+          <ul class="flex flex-col justify-between items-center gap-4 w-full">
             <li class="flex gap-2 items-start">
               <span class="h-full w-full pt-1 max-w-4 max-h-4"
                 ><img
@@ -218,49 +214,7 @@
                   alt="list-icon"
               /></span>
               <p
-                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
-              >
-                Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
-                vulputate nisl eu.
-              </p>
-            </li>
-            <li class="flex gap-2 items-start">
-              <span class="h-full w-full pt-1 max-w-4 max-h-4"
-                ><img
-                  class="w-auto h-auto max-h-full max-w-full"
-                  src="./assets/images/list-style-img.svg"
-                  alt="list-icon"
-              /></span>
-              <p
-                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
-              >
-                Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
-                vulputate nisl eu.
-              </p>
-            </li>
-            <li class="flex gap-2 items-start">
-              <span class="h-full w-full pt-1 max-w-4 max-h-4"
-                ><img
-                  class="w-auto h-auto max-h-full max-w-full"
-                  src="./assets/images/list-style-img.svg"
-                  alt="list-icon"
-              /></span>
-              <p
-                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
-              >
-                Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
-                vulputate nisl eu.
-              </p>
-            </li>
-            <li class="flex gap-2 items-start">
-              <span class="h-full w-full pt-1 max-w-4 max-h-4"
-                ><img
-                  class="w-auto h-auto max-h-full max-w-full"
-                  src="./assets/images/list-style-img.svg"
-                  alt="list-icon"
-              /></span>
-              <p
-                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+                class="font-['Mulish'] text-left hyphens-auto text-sm font-normal text-[#000000] antialiased"
               >
                 Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
                 vulputate nisl eu.
@@ -291,23 +245,27 @@
 
           <a
             href="./error404.html"
-            class="p-4 flex items-center w-full max-w-max bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] rounded-full"
+            class="py-2 px-8 flex items-center w-full max-w-max bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] rounded-full"
           >
             <p
-              class="antialiased capitalize font-[Poppins] text-center text-sm md:text-base font-black text-[#FFFFFF]"
+              class="antialiased capitalize font-[Poppins] text-center text-sm sm:text-xl md:text-2xl font-black hover:text-[#c4c4c4] text-[#FFFFFF]"
             >
               Click Here Now to Get Started
             </p>
           </a>
 
-          <div class="flex flex-col sm:flex-row justify-center items-center w-full gap-4">
+          <div
+            class="flex flex-col sm:flex-row justify-center items-center w-full gap-2"
+          >
             <div
               class="flex flex-col gap-1 items-center justify-center h-full w-full max-w-max"
             >
-              <div class="flex [@media_(max-width:300px)]:flex-col gap-1 items-center justify-center">
-                <div class="flex gap-1 items-center justify-center">
+              <div
+                class="flex [@media_(max-width:300px)]:flex-col gap-0 items-center justify-center"
+              >
+                <div class="flex gap-0 items-center justify-center">
                   <span
-                    class="flex justify-center w-full h-full max-w-4 max-h-4"
+                    class="flex justify-center w-full h-full max-w-3 max-h-3"
                   >
                     <img
                       class="w-auto h-auto max-w-full max-h-full"
@@ -316,7 +274,7 @@
                     />
                   </span>
                   <span
-                    class="flex justify-center w-full h-full max-w-4 max-h-4"
+                    class="flex justify-center w-full h-full max-w-3 max-h-3"
                   >
                     <img
                       class="w-auto h-auto max-w-full max-h-full"
@@ -327,17 +285,15 @@
                 </div>
 
                 <p
-                  class="capitalize antialiased text-[#FFFFFF] font-light text-center text-[10px] sm:text-xs font-['Poppins']"
+                  class="capitalize antialiased hover:text-[#c4c4c4] text-[#FFFFFF] font-light text-center text-[10px] font-['Poppins']"
                 >
                   Fully Mac OS & PC Compatible
                 </p>
               </div>
 
-              <div
-                class="flex justify-center gap-1 rounded-md"
-              >
+              <div class="flex justify-center gap-1 rounded-md">
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -346,7 +302,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -355,7 +311,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -364,7 +320,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -376,7 +332,7 @@
             </div>
 
             <div
-              class="w-full max-w-[50px] max-h-[50px] rounded-full flex justify-center aspect-square"
+              class="w-full max-w-[40px] max-h-[40px] rounded-full flex justify-center aspect-square"
             >
               <img
                 class="w-auto h-auto max-w-full max-h-full bg-[#FFFFFF] rounded-full aspect-square"
@@ -385,37 +341,42 @@
               />
             </div>
 
-            <p class="text-center text-[#FFFFFF] font-normal font-['Poppins'] text-xs">14 Days Money Back <br> <span class="font-semibold text-sm">Guarantee</span></p>
+            <p
+              class="text-center hover:text-[#c4c4c4] text-[#FFFFFF] font-normal font-['Poppins'] text-[10px]"
+            >
+              14 Days Money Back <br />
+              <span class="font-semibold text-sm">Guarantee</span>
+            </p>
           </div>
 
 
-          <div class="flex flex-col gap-1 justify-center pt-4">
-            <p class="antialiased font-semibold font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-sm sm:text-xs md:text-base">2,559+ People can’t be Wrong</p>
-            <p class="antialiased font-medium font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-xs">They are all using Vidxir to accelerate their income growth</p>
+          <div class="flex flex-col gap-1 justify-center items-center pt-4">
+            <p class="antialiased font-semibold font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-sm sm:text-xl md:text-2xl">2,559+ People can’t be Wrong</p>
+            <p class="antialiased font-medium font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-[10px]">They are all using Vidxir to accelerate their income growth</p>
 
-            <div class="flex items-center bg-[#3e0867] px-5 py-2 rounded-[30px]">
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+            <div class="flex items-center justify-center bg-[#3e0867] w-full max-w-[280px] px-2 py-1 rounded-[30px]">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-1.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-2.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-3.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-4.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-5.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-6.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-7.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-8.jpg" alt="satisfied customer photo" />
               </div>
             </div>
@@ -866,23 +827,27 @@
 
           <a
             href="./error404.html"
-            class="p-4 flex items-center w-full max-w-max bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] rounded-full"
+            class="py-2 px-8 flex items-center w-full max-w-max bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] rounded-full"
           >
             <p
-              class="antialiased capitalize font-[Poppins] text-center text-sm md:text-base font-black text-[#FFFFFF]"
+              class="antialiased capitalize font-[Poppins] text-center text-sm sm:text-xl md:text-2xl font-black hover:text-[#c4c4c4] text-[#FFFFFF]"
             >
               Click Here Now to Get Started
             </p>
           </a>
 
-          <div class="flex flex-col sm:flex-row justify-center items-center w-full gap-4">
+          <div
+            class="flex flex-col sm:flex-row justify-center items-center w-full gap-2"
+          >
             <div
               class="flex flex-col gap-1 items-center justify-center h-full w-full max-w-max"
             >
-              <div class="flex [@media_(max-width:300px)]:flex-col gap-1 items-center justify-center">
-                <div class="flex gap-1 items-center justify-center">
+              <div
+                class="flex [@media_(max-width:300px)]:flex-col gap-0 items-center justify-center"
+              >
+                <div class="flex gap-0 items-center justify-center">
                   <span
-                    class="flex justify-center w-full h-full max-w-4 max-h-4"
+                    class="flex justify-center w-full h-full max-w-3 max-h-3"
                   >
                     <img
                       class="w-auto h-auto max-w-full max-h-full"
@@ -891,7 +856,7 @@
                     />
                   </span>
                   <span
-                    class="flex justify-center w-full h-full max-w-4 max-h-4"
+                    class="flex justify-center w-full h-full max-w-3 max-h-3"
                   >
                     <img
                       class="w-auto h-auto max-w-full max-h-full"
@@ -902,17 +867,15 @@
                 </div>
 
                 <p
-                  class="capitalize antialiased text-[#FFFFFF] font-light text-center text-[10px] sm:text-xs font-['Poppins']"
+                  class="capitalize antialiased hover:text-[#c4c4c4] text-[#FFFFFF] font-light text-center text-[10px] font-['Poppins']"
                 >
                   Fully Mac OS & PC Compatible
                 </p>
               </div>
 
-              <div
-                class="flex justify-center gap-1 rounded-md"
-              >
+              <div class="flex justify-center gap-1 rounded-md">
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -921,7 +884,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -930,7 +893,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -939,7 +902,7 @@
                   />
                 </div>
                 <div
-                  class="flex justify-center w-full h-full max-w-[69.93px] max-h-[39.63px]"
+                  class="flex justify-center w-full h-full max-w-[40px] max-h-[22.67px]"
                 >
                   <img
                     class="w-auto h-auto max-w-full max-h-full rounded-md"
@@ -951,7 +914,7 @@
             </div>
 
             <div
-              class="w-full max-w-[50px] max-h-[50px] rounded-full flex justify-center aspect-square"
+              class="w-full max-w-[40px] max-h-[40px] rounded-full flex justify-center aspect-square"
             >
               <img
                 class="w-auto h-auto max-w-full max-h-full bg-[#FFFFFF] rounded-full aspect-square"
@@ -960,37 +923,42 @@
               />
             </div>
 
-            <p class="text-center text-[#FFFFFF] font-normal font-['Poppins'] text-xs">14 Days Money Back <br> <span class="font-semibold text-sm">Guarantee</span></p>
+            <p
+              class="text-center hover:text-[#c4c4c4] text-[#FFFFFF] font-normal font-['Poppins'] text-[10px]"
+            >
+              14 Days Money Back <br />
+              <span class="font-semibold text-sm">Guarantee</span>
+            </p>
           </div>
 
 
-          <div class="flex flex-col gap-1 justify-center pt-4">
-            <p class="antialiased font-semibold font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-sm sm:text-xs md:text-base">2,559+ People can’t be Wrong</p>
-            <p class="antialiased font-medium font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-xs">They are all using Vidxir to accelerate their income growth</p>
+          <div class="flex flex-col gap-1 justify-center items-center pt-4">
+            <p class="antialiased font-semibold font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-sm sm:text-xl md:text-2xl">2,559+ People can’t be Wrong</p>
+            <p class="antialiased font-medium font-['Bai_Jamjuree'] text-center text-[#FFFFFF] text-[10px]">They are all using Vidxir to accelerate their income growth</p>
 
-            <div class="flex items-center bg-[#3e0867] px-5 py-2 rounded-[30px]">
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+            <div class="flex items-center justify-center bg-[#3e0867] w-full max-w-[280px] px-2 py-1 rounded-[30px]">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-1.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-2.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-3.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-4.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-5.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-6.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-7.jpg" alt="satisfied customer photo" />
               </div>
-              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[50px] max-h-[50px] aspect-square">
+              <div class="bg-[#3e0867] flex justify-center translate-x-[6px] -ml-3 border-2 border-solid border-[#0c8ce9] rounded-full overflow-hidden h-full w-full max-w-[40px] max-h-[40px] aspect-square">
                 <img class="w-auto h-auto max-w-full max-h-full" src="./assets/images/sc-8.jpg" alt="satisfied customer photo" />
               </div>
             </div>
