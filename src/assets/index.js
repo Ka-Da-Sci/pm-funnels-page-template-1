@@ -26,25 +26,25 @@ window.addEventListener('load', ()=> {
 });
 
 
-// EMAIL FORM INPUTS VALIDATION FUNCTION
-const emailValidation = (emailId, errorMessageId, event) => {
-  const emailInput = document.getElementById(emailId);
-  const errorMessage = document.getElementById(errorMessageId);
-  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// // EMAIL FORM INPUTS VALIDATION FUNCTION
+// const emailValidation = (emailId, errorMessageId, event) => {
+//   const emailInput = document.getElementById(emailId);
+//   const errorMessage = document.getElementById(errorMessageId);
+//   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  if (!emailPattern.test(emailInput.value)) {
-    event.preventDefault();
-    emailInput.classList.add("error");
-    errorMessage.style.display = "inline";
-  } else {
-    emailInput.classList.remove("error");
-    errorMessage.style.display = "none";
-  }
+//   if (!emailPattern.test(emailInput.value)) {
+//     event.preventDefault();
+//     emailInput.classList.add("error");
+//     errorMessage.style.display = "inline";
+//   } else {
+//     emailInput.classList.remove("error");
+//     errorMessage.style.display = "none";
+//   }
 
-  document.getElementById(emailId).oninput = () => {
-    errorMessage.style.display = "none";
-  };
-};
+//   document.getElementById(emailId).oninput = () => {
+//     errorMessage.style.display = "none";
+//   };
+// };
 
 
 // const testimonies = document.querySelector(".testimonials-track").children;
